@@ -1,6 +1,7 @@
 # ardUI
 
-_Note: ardUI is in pre-alpha now, many features are still in development_
+_Note: ardUI is in pre-alpha now and this wiki will be updated regularly to include the latest updates_  
+_Note: This wiki was recently created and lacks basic framework description at the moment but it will be added soon_
 
 ### What is ardUI?
 ardUI is a simple yet powerful framework that allows you to quickly build complex, interactive and beautiful interfaces 
